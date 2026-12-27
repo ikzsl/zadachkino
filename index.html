@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffdf8">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <meta name="description" content="Задачкино — интерактивный тренажёр по математике для 1 класса: 169 нестандартных задач, проверка ответов, подсказки и решения.">
+  <title>Задачкино — нестандартные задачи по математике для 1 класса</title>
+  <link rel="icon" href="assets/favicon.svg?v=169.2" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css?v=169.2">
+</head>
+<body>
+  <a class="skip-link" href="#tasks">Перейти к задачам</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Задачкино — на главную">
+        <span class="brand-mark" aria-hidden="true">З</span>
+        <span class="brand-text">
+          <strong>Задачкино</strong>
+          <small>тренажёр по математике</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#tasks">Задачи</a>
+        <a href="#how">Как это работает</a>
+      </nav>
+
+      <a class="header-progress" id="headerProgressLink" href="#tasks" aria-label="Решено задач">
+        <span class="header-progress-dot" aria-hidden="true"></span>
+        <span id="headerProgress">0 / 169</span>
+        <small>решено</small>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Тренажёр для 1 класса
+          </span>
+          <h1>Задачи, которые <span class="mark">учат думать</span></h1>
+          <p class="hero-lead">
+            169 нестандартных задач по математике с мгновенной проверкой, подсказками и понятными решениями. Выбирай тему, рассуждай и собирай звёзды!
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-large" id="startBtn" type="button">
+              Начать решать
+              <span aria-hidden="true">→</span>
+            </button>
+            <button class="btn btn-soft btn-large" id="randomBtn" type="button">
+              <span aria-hidden="true">🎲</span>
+              Случайная задача
+            </button>
+          </div>
+          <div class="hero-facts" aria-label="Коротко о тренажёре">
+            <div class="hero-fact">
+              <strong>169</strong>
+              <span>задач</span>
+            </div>
+            <div class="hero-fact">
+              <strong>8</strong>
+              <span>тем</span>
+            </div>
+            <div class="hero-fact">
+              <strong>0</strong>
+              <span>регистраций</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-splash"></div>
+          <div class="hero-dots"></div>
+
+          <div class="hero-note">
+            <div class="hero-note-top">
+              <span class="hero-note-pill">Пример задачи</span>
+              <span class="hero-note-stars">★ ★ ★</span>
+            </div>
+            <p>У Пети 5 яблок, а у Коли — на 3 больше. Сколько яблок у Коли?</p>
+            <div class="hero-note-answer">
+              <span class="hero-answer-box">8</span>
+              <span class="hero-answer-check" aria-hidden="true">✓</span>
+            </div>
+            <div class="hero-note-result">
+              <span aria-hidden="true">⭐</span>
+              Верно! +1 звезда
+            </div>
+          </div>
+
+          <div class="hero-float hero-float-one" aria-hidden="true">5 + 3</div>
+          <div class="hero-float hero-float-two" aria-hidden="true">?</div>
+          <div class="hero-float hero-float-three" aria-hidden="true">🧠</div>
+
+          <div class="hero-mini-card">
+            <div class="mini-ring"><span>7%</span></div>
+            <div>
+              <strong>12 из 169</strong>
+              <small>уже решено</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip container" aria-label="Что внутри">
+      <div class="stat-item">
+        <span class="stat-icon stat-icon-yellow" aria-hidden="true">⚡</span>
+        <div>
+          <strong>Проверка сразу</strong>
+          <span>Ответ видно в ту же секунду</span>
+        </div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon stat-icon-mint" aria-hidden="true">💡</span>
+        <div>
+          <strong>Подсказки</strong>
+          <span>Если задача не поддаётся</span>
+        </div>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon stat-icon-blue" aria-hidden="true">🏆</span>
+        <div>
+          <strong>Звёзды и прогресс</strong>
+          <span>Сохраняется в браузере</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="how container" id="how">
+      <div class="section-heading">
+        <span class="kicker">Как это работает</span>
+        <h2>Три шага до звёздочки</h2>
+        <p>Никаких регистраций и сложных настроек — открывай и решай.</p>
+      </div>
+      <div class="how-grid">
+        <article class="how-card">
+          <span class="how-number">01</span>
+          <span class="how-icon how-icon-coral" aria-hidden="true">📚</span>
+          <h3>Выбери тему</h3>
+          <p>Логика, числа, время, фигуры, весы, маршруты, головоломки — восемь тем на любой вкус.</p>
+        </article>
+        <article class="how-card">
+          <span class="how-number">02</span>
+          <span class="how-icon how-icon-mint" aria-hidden="true">✏️</span>
+          <h3>Реши задачу</h3>
+          <p>Введи число или выбери вариант ответа. Если ошибся — не страшно: попробуй ещё раз.</p>
+        </article>
+        <article class="how-card">
+          <span class="how-number">03</span>
+          <span class="how-icon how-icon-violet" aria-hidden="true">🌟</span>
+          <h3>Получи награду</h3>
+          <p>Правильный ответ закрепляет задачу, а подсказка и решение помогут разобраться в трудной.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="trainer container" id="tasks">
+      <div class="app-heading">
+        <div>
+          <span class="kicker">Тренажёр</span>
+          <h2>Выбирай задачу и решай</h2>
+        </div>
+        <div class="app-badges" aria-hidden="true">
+          <span class="app-badge">169 задач</span>
+          <span class="app-badge">8 тем</span>
+          <span class="app-badge app-badge-accent">без регистрации</span>
+        </div>
+      </div>
+
+      <div class="topic-tabs" id="topicTabs" role="group" aria-label="Темы задач"></div>
+
+      <div class="workspace">
+        <aside class="sidebar" aria-label="Навигация по задачам">
+          <section class="side-card progress-card">
+            <div class="progress-ring" id="progressRing" style="--p: 0" role="img" aria-label="Решено 0 процентов">
+              <div class="progress-ring-inner">
+                <strong id="progressPercent">0%</strong>
+                <span>готово</span>
+              </div>
+            </div>
+            <div class="progress-info">
+              <h2>Твой прогресс</h2>
+              <p><strong id="progressSolved">0</strong> из <span id="progressTotal">169</span> задач решено</p>
+              <div class="progress-detail">
+                <span>С первой попытки</span>
+                <strong id="firstTry">0</strong>
+              </div>
+              <div class="progress-detail">
+                <span>Осталось</span>
+                <strong id="progressLeft">169</strong>
+              </div>
+              <button class="progress-reset" id="resetProgressBtn" type="button">
+                ↺ Сбросить прогресс
+              </button>
+            </div>
+          </section>
+
+          <section class="side-card task-nav-card">
+            <div class="task-nav-head">
+              <h2>Задачи</h2>
+              <span id="topicCount" class="task-nav-count">0</span>
+            </div>
+            <div class="task-list" id="taskList"></div>
+          </section>
+
+          <div class="side-note">
+            <span class="side-note-icon" aria-hidden="true">💬</span>
+            <p><strong>Совет.</strong> Не спеши. Сначала перечитай условие и представь картинку — многие задачи становятся понятнее, если нарисовать их.</p>
+          </div>
+        </aside>
+
+        <section class="stage" aria-label="Текущая задача">
+          <div class="mobile-picker">
+            <button class="picker-arrow" id="mobilePrev" type="button" aria-label="Предыдущая задача">←</button>
+            <label class="picker-select">
+              <span>Задача</span>
+              <select id="mobileTaskSelect" aria-label="Выбрать задачу"></select>
+            </label>
+            <span class="picker-count" id="mobileCount">1 / 169</span>
+            <button class="picker-arrow" id="mobileNext" type="button" aria-label="Следующая задача">→</button>
+          </div>
+
+          <article class="task-card" id="taskCard" aria-live="polite">
+            <div class="task-loading">Загружаем задачу…</div>
+          </article>
+
+          <nav class="stage-nav" aria-label="Переход между задачами">
+            <button class="stage-nav-btn" id="prevBtn" type="button">
+              <span class="stage-nav-arrow" aria-hidden="true">←</span>
+              <span class="stage-nav-text">
+                <small>Предыдущая</small>
+                <strong id="prevLabel">№ 0</strong>
+              </span>
+            </button>
+            <span class="stage-count" id="taskPosition">Задача 1 из 169</span>
+            <button class="stage-nav-btn stage-nav-btn-next" id="nextBtn" type="button">
+              <span class="stage-nav-text">
+                <small>Следующая</small>
+                <strong id="nextLabel">№ 2</strong>
+              </span>
+              <span class="stage-nav-arrow" aria-hidden="true">→</span>
+            </button>
+          </nav>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">З</span>
+        <div>
+          <strong>Задачкино</strong>
+          <p>Нестандартные задачи, которые хочется решать.</p>
+        </div>
+      </div>
+      <p class="footer-note">
+        Задачи адаптированы по мотивам сборника Г. Г. Левитаса «Нестандартные задачи по математике. 1 класс» (М.: Илекса, 2010).
+        Прогресс сохраняется только в этом браузере.
+      </p>
+      <p class="footer-copy">© 2026 Задачкино</p>
+    </div>
+  </footer>
+
+  <dialog class="reset-dialog" id="resetDialog" aria-labelledby="resetTitle">
+    <form method="dialog" class="dialog-card">
+      <span class="dialog-icon" aria-hidden="true">↺</span>
+      <h2 id="resetTitle">Сбросить прогресс?</h2>
+      <p>Все решённые задачи и попытки исчезнут. Придётся начинать заново.</p>
+      <div class="dialog-actions">
+        <button class="btn btn-soft" value="cancel">Оставить</button>
+        <button class="btn btn-danger" value="reset">Сбросить</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+
+  <script src="data.js?v=169.2"></script>
+  <script src="tasks/tasks-001-040.js?v=169.2"></script>
+  <script src="tasks/tasks-041-080.js?v=169.2"></script>
+  <script src="tasks/tasks-081-120.js?v=169.2"></script>
+  <script src="tasks/tasks-121-169.js?v=169.2"></script>
+  <script src="app.js?v=169.2"></script>
+</body>
+</html>
