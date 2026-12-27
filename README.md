@@ -33,6 +33,12 @@ python -m http.server 4173
 
 Сайт статический: сборка, Node.js и сторонние библиотеки не требуются. Шрифт Nunito лежит в `assets/fonts/` и подключается локально; он распространяется по лицензии SIL OFL 1.1 (см. `assets/fonts/OFL.txt`).
 
+## Публикация
+
+Сайт опубликован на GitHub Pages: <https://ikzsl.github.io/zadachkino/>
+
+Исходный код: <https://github.com/ikzsl/zadachkino>
+
 ## Скриншоты
 
 ![Первый экран](screenshots/hero.png)
